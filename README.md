@@ -52,25 +52,15 @@ HTML, CSS, JavaScript, React, Tailwind CSS, Python, FastAPI, MySQL, and JSON.
 
 ### 📸 MEALGo Project Screenshots
 
-**Screenshot 1**
+**Screenshot 1** — `Unknown-7.jpg`
 
-![MEALGo Screenshot 1](images/Unknown-7.jpg)
+**Screenshot 2** — `Unknown-6.jpg`
 
-**Screenshot 2**
+**Screenshot 3** — `Unknown-5.jpg`
 
-![MEALGo Screenshot 2](images/Unknown-6.jpg)
+**Screenshot 4** — `Unknown-4.jpg`
 
-**Screenshot 3**
-
-![MEALGo Screenshot 3](images/Unknown-5.jpg)
-
-**Screenshot 4**
-
-![MEALGo Screenshot 4](images/Unknown-4.jpg)
-
-**Screenshot 5**
-
-![MEALGo Screenshot 5](images/Unknown-3.jpg)
+**Screenshot 5** — `Unknown-3.jpg`
 
 ---
 
